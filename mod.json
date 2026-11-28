@@ -1,0 +1,36 @@
+{
+  "folium": 2,
+  "id": "musicfree-source-bridge",
+  "name": "第三方音乐源导入器",
+  "version": "1.1.4",
+  "author": "longming",
+  "description": "by-longming：导入 Folia 歌单、QQ 音乐分享链接和 MusicFree 音乐源，使用原生首页歌单与播放按钮，在平台菜单中统一管理；兼容QQ歌词接口。",
+  "client": "client.js",
+  "main": "main.cjs",
+  "folia": ">=0.8.2 <0.9.0",
+  "sources": [
+    {
+      "id": "musicfree",
+      "name": {
+        "zh-CN": "第三方音乐源 · by-longming",
+        "en": "MusicFree · by-longming"
+      },
+      "requires": [
+        "search@1",
+        "songs@1",
+        "playback.audio@1",
+        "lyrics@1",
+        "auth@1",
+        "library@1",
+        "catalog@1"
+      ]
+    }
+  ],
+  "permissions": [
+    "net.fetch",
+    "filesystem.data"
+  ],
+  "experimental": [
+    "omni.providers"
+  ]
+}
